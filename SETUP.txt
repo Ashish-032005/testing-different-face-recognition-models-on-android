@@ -1,0 +1,34 @@
+SETUP NOTE
+==========
+
+This project is missing one auto-generated file: gradle/wrapper/gradle-wrapper.jar
+(it was not bundled to keep the archive small).
+
+You have three easy options to get it:
+
+OPTION A — Open in Android Studio (easiest)
+-------------------------------------------
+Open the FaceDetectionApp folder in Android Studio (Hedgehog 2023.1.1 or newer).
+On first open, the IDE will detect the missing wrapper and offer to "Use Gradle
+from: gradle-wrapper.properties" — accept. The IDE will fetch the wrapper jar
+automatically and sync the project.
+
+OPTION B — Run gradle wrapper from command line (if you have Gradle installed)
+------------------------------------------------------------------------------
+From the FaceDetectionApp folder:
+
+    gradle wrapper --gradle-version 8.7
+
+This will generate gradle-wrapper.jar and the gradlew / gradlew.bat scripts.
+
+OPTION C — Copy from any other Android project
+----------------------------------------------
+If you have another Android project on disk, copy its
+gradle/wrapper/gradle-wrapper.jar into this project's
+gradle/wrapper/ folder. Any reasonably recent jar will work.
+
+After any of these, you can build with:
+
+    ./gradlew assembleDebug
+
+Or just hit the Run button in Android Studio.

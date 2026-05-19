@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Face Detection</string>
+    <string name="model_label">Model:</string>
+    <string name="flip_camera">Flip camera</string>
+    <string name="initializing">Initializing…</string>
+</resources>
